@@ -1,6 +1,6 @@
 {
   "shipName": "Nebula Runner",
-  "color": "#22d3ee",
+  "color": "red",
   "shipModel": "interceptor",
   "emblem": "comet"
 }
